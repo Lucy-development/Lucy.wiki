@@ -3,7 +3,7 @@
 * connect with people by instant messaging using Estonian ID card authentication -- this makes Lucy the securest IM system on the planet
 * share files
 * see conversation history (including messages that were sent on previous sessions) including photo history
-* use a secure contact mangemnent system that allows finding contacts only by a specified token (e.g. phone number, e-mail)
+* use a secure contact management system that allows finding contacts only by a specified token (e.g. phone number, e-mail)
 * get notified of incoming events
 * receive notifications on their e-mail if they're not present
 * format message text
