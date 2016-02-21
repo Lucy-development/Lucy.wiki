@@ -2,10 +2,9 @@
 
 ```sql
 
-
-CREATE TABLE conservation (
+CREATE TABLE conversation (
                 id VARCHAR(1000) NOT NULL,
-                CONSTRAINT conservation_pk PRIMARY KEY (id)
+                CONSTRAINT conversation_pk PRIMARY KEY (id)
 );
 
 
@@ -18,12 +17,12 @@ CREATE TABLE file (
 
 
 CREATE TABLE message (
-                conservation_id VARCHAR(1000) NOT NULL,
+                conversation_id VARCHAR(1000) NOT NULL,
                 sender VARCHAR(11),
                 recipient VARCHAR(11),
                 content VARCHAR(100000),
                 date DATE NOT NULL,
-                CONSTRAINT message_pk PRIMARY KEY (conservation_id)
+                CONSTRAINT message_pk PRIMARY KEY (conversation_id)
 );
 
 
@@ -58,9 +57,9 @@ COMMENT ON COLUMN person.id IS 'ID-card';
 
 
 CREATE TABLE participant (
-                conservation_id VARCHAR(1000) NOT NULL,
+                conversation_id VARCHAR(1000) NOT NULL,
                 participant_id VARCHAR(11) NOT NULL,
-                CONSTRAINT participant_pk PRIMARY KEY (conservation_id)
+                CONSTRAINT participant_pk PRIMARY KEY (conversation_id)
 );
 COMMENT ON COLUMN participant.participant_id IS 'ID-card';
 
@@ -95,22 +94,22 @@ COMMENT ON COLUMN phone.id IS 'ID-card';
 
 
 ALTER TABLE message ADD CONSTRAINT conservation_message_fk
-FOREIGN KEY (conservation_id)
-REFERENCES conservation (id)
+FOREIGN KEY (conversation_id)
+REFERENCES conversation (id)
 ON DELETE CASCADE
 ON UPDATE CASCADE
 NOT DEFERRABLE;
 
 ALTER TABLE file ADD CONSTRAINT conservation_file_fk
 FOREIGN KEY (id)
-REFERENCES conservation (id)
+REFERENCES conversation (id)
 ON DELETE CASCADE
 ON UPDATE CASCADE
 NOT DEFERRABLE;
 
 ALTER TABLE participant ADD CONSTRAINT conservation_participant_fk
-FOREIGN KEY (conservation_id)
-REFERENCES conservation (id)
+FOREIGN KEY (conversation_id)
+REFERENCES conversation (id)
 ON DELETE CASCADE
 ON UPDATE CASCADE
 NOT DEFERRABLE;
