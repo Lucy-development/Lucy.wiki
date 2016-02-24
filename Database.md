@@ -52,6 +52,9 @@ COMMENT ON COLUMN person.id IS 'ID-card';
 
 
 ALTER SEQUENCE person_id_seq OWNED BY person.id;
+```
+
+
 ## Code (Generic SQL-92)
 ```sql
 
