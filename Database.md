@@ -52,44 +52,31 @@ COMMENT ON COLUMN person.id IS 'ID-card';
 
 
 ALTER SEQUENCE person_id_seq OWNED BY person.id;
-```
 
 
-## Code (Generic SQL-92)
-```sql
-
-CREATE TABLE file (
-                id INTEGER NOT NULL,
-                timestamp TIMESTAMP NOT NULL,
-                sender INTEGER NOT NULL,
-                recipient INTEGER NOT NULL,
-                file BLOB NOT NULL,
-                meta VARCHAR(200),
-                CONSTRAINT file_pk PRIMARY KEY (id)
-);
+CREATE VIEW messages AS
+SELECT timestamp, sender, recipient, content 
+FROM message
 
 
-CREATE TABLE message (
-                id INTEGER NOT NULL,
-                timestamp TIMESTAMP NOT NULL,
-                sender INTEGER,
-                recipient INTEGER NOT NULL,
-                content VARCHAR(10000),
-                meta VARCHAR(200),
-                CONSTRAINT message_pk PRIMARY KEY (id)
-);
+CREATE VIEW birthday_today AS
+SELECT person.id AS person_id,
+message.id AS message_id FROM message
+INNER JOIN person ON (message.recipient = person.id) 
+WHERE person.b_day = CURRENT_DATE
 
 
-CREATE TABLE person (
-                id INTEGER NOT NULL,
-                f_name VARCHAR(100),
-                l_name VARCHAR(100),
-                nickname VARCHAR(100),
-                b_day DATE,
-                email VARCHAR(254),
-                phone VARCHAR(50),
-                meta VARCHAR(200),
-                CONSTRAINT person_pk PRIMARY KEY (id)
-);
-COMMENT ON COLUMN person.id IS 'ID-card';
+CREATE OR REPLACE FUNCTION messages_today_by(person_id INTEGER)
+  RETURNS BIGINT
+AS
+  $BODY$
+    SELECT
+      COUNT(message.id)
+    FROM
+      person INNER JOIN message ON (person.id = message.sender)
+      WHERE 
+      person_id = person.id AND
+      message.timestamp::date = CURRENT_DATE;
+  $BODY$
+LANGUAGE sql STABLE ;
 ```
