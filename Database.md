@@ -79,4 +79,20 @@ AS
       message.timestamp::date = CURRENT_DATE;
   $BODY$
 LANGUAGE sql STABLE ;
+
+
+CREATE TABLE public.contact (
+                person_id INTEGER NOT NULL,
+                contact_id INTEGER NOT NULL,
+                CONSTRAINT contact_pk PRIMARY KEY (person_id)
+);
+COMMENT ON COLUMN public.contact.person_id IS 'ID-card';
+
+
+ALTER TABLE public.contact ADD CONSTRAINT person_contact_fk
+FOREIGN KEY (person_id)
+REFERENCES public.person (id)
+ON DELETE NO ACTION
+ON UPDATE NO ACTION
+NOT DEFERRABLE;
 ```
