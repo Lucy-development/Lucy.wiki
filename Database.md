@@ -70,9 +70,9 @@ ON UPDATE NO ACTION
 NOT DEFERRABLE;
 
 
-
 CREATE VIEW v_person AS
 SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
+
 
 CREATE VIEW messages AS
 SELECT timestamp, sender, recipient, content 
@@ -102,6 +102,7 @@ AS
     SELECT * FROM v_person WHERE id = in_id;
   $BODY$
 LANGUAGE sql STABLE ;
+
 
 CREATE OR REPLACE FUNCTION messages_today_by(person_id INTEGER)
   RETURNS BIGINT
