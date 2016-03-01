@@ -3,8 +3,6 @@
 
 ## Code (PostgreSQL)
 ```sql
-
-
 CREATE SEQUENCE file_id_seq;
 
 CREATE TABLE file (
@@ -76,14 +74,14 @@ SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
 
 CREATE VIEW messages AS
 SELECT timestamp, sender, recipient, content 
-FROM message
+FROM message;
 
 
 CREATE VIEW birthday_today AS
 SELECT person.id AS person_id,
 message.id AS message_id FROM message
 INNER JOIN person ON (message.recipient = person.id) 
-WHERE person.b_day = CURRENT_DATE
+WHERE person.b_day = CURRENT_DATE;
 
 
 CREATE OR REPLACE FUNCTION person_by_email(in_email VARCHAR)
