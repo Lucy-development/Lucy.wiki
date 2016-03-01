@@ -95,4 +95,12 @@ REFERENCES public.person (id)
 ON DELETE NO ACTION
 ON UPDATE NO ACTION
 NOT DEFERRABLE;
+
+CREATE OR REPLACE FUNCTION personByEmail(in_email VARCHAR)
+  RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR, nickname VARCHAR, b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
+AS
+  $BODY$
+    SELECT * FROM person WHERE email = in_email;
+  $BODY$
+LANGUAGE sql STABLE ;
 ```
