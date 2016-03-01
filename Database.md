@@ -102,11 +102,19 @@ SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
 CREATE VIEW v_person AS
 SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
 
-CREATE OR REPLACE FUNCTION personByEmail(in_email VARCHAR)
+CREATE OR REPLACE FUNCTION person_by_email(in_email VARCHAR)
   RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
 AS
   $BODY$
     SELECT * FROM v_person WHERE email = in_email;
+  $BODY$
+LANGUAGE sql STABLE ;
+
+CREATE OR REPLACE FUNCTION person_by_id(in_id INTEGER)
+  RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
+AS
+  $BODY$
+    SELECT * FROM v_person WHERE id = in_id;
   $BODY$
 LANGUAGE sql STABLE ;
 
