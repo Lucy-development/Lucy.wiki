@@ -54,33 +54,6 @@ COMMENT ON COLUMN person.id IS 'ID-card';
 ALTER SEQUENCE person_id_seq OWNED BY person.id;
 
 
-CREATE VIEW messages AS
-SELECT timestamp, sender, recipient, content 
-FROM message
-
-
-CREATE VIEW birthday_today AS
-SELECT person.id AS person_id,
-message.id AS message_id FROM message
-INNER JOIN person ON (message.recipient = person.id) 
-WHERE person.b_day = CURRENT_DATE
-
-
-CREATE OR REPLACE FUNCTION messages_today_by(person_id INTEGER)
-  RETURNS BIGINT
-AS
-  $BODY$
-    SELECT
-      COUNT(message.id)
-    FROM
-      person INNER JOIN message ON (person.id = message.sender)
-      WHERE 
-      person_id = person.id AND
-      message.timestamp::date = CURRENT_DATE;
-  $BODY$
-LANGUAGE sql STABLE ;
-
-
 CREATE TABLE public.contact (
                 person_id INTEGER NOT NULL,
                 contact_id INTEGER NOT NULL,
@@ -96,8 +69,21 @@ ON DELETE NO ACTION
 ON UPDATE NO ACTION
 NOT DEFERRABLE;
 
+
+
 CREATE VIEW v_person AS
 SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
+
+CREATE VIEW messages AS
+SELECT timestamp, sender, recipient, content 
+FROM message
+
+
+CREATE VIEW birthday_today AS
+SELECT person.id AS person_id,
+message.id AS message_id FROM message
+INNER JOIN person ON (message.recipient = person.id) 
+WHERE person.b_day = CURRENT_DATE
 
 
 CREATE OR REPLACE FUNCTION person_by_email(in_email VARCHAR)
@@ -108,6 +94,7 @@ AS
   $BODY$
 LANGUAGE sql STABLE ;
 
+
 CREATE OR REPLACE FUNCTION person_by_id(in_id INTEGER)
   RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
 AS
@@ -116,4 +103,17 @@ AS
   $BODY$
 LANGUAGE sql STABLE ;
 
+CREATE OR REPLACE FUNCTION messages_today_by(person_id INTEGER)
+  RETURNS BIGINT
+AS
+  $BODY$
+    SELECT
+      COUNT(message.id)
+    FROM
+      v_person INNER JOIN message ON (v_person.id = message.sender)
+      WHERE 
+      person_id = v_person.id AND
+      message.timestamp::date = CURRENT_DATE;
+  $BODY$
+LANGUAGE sql STABLE ;
 ```
