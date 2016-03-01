@@ -99,8 +99,6 @@ NOT DEFERRABLE;
 CREATE VIEW v_person AS
 SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
 
-CREATE VIEW v_person AS
-SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
 
 CREATE OR REPLACE FUNCTION person_by_email(in_email VARCHAR)
   RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
