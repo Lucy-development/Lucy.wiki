@@ -96,11 +96,18 @@ ON DELETE NO ACTION
 ON UPDATE NO ACTION
 NOT DEFERRABLE;
 
+CREATE VIEW v_person AS
+SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
+
+CREATE VIEW v_person AS
+SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
+
 CREATE OR REPLACE FUNCTION personByEmail(in_email VARCHAR)
-  RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR, nickname VARCHAR, b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
+  RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
 AS
   $BODY$
-    SELECT * FROM person WHERE email = in_email;
+    SELECT * FROM v_person WHERE email = in_email;
   $BODY$
 LANGUAGE sql STABLE ;
+
 ```
