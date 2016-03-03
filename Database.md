@@ -116,4 +116,12 @@ AS
       message.timestamp::date = CURRENT_DATE;
   $BODY$
 LANGUAGE sql STABLE ;
+
+CREATE OR REPLACE FUNCTION person_friends(in_id INTEGER)
+  RETURNS TABLE(contact_id INTEGER)
+AS
+  $BODY$
+    SELECT contact_id FROM v_friends WHERE person_id = in_id;
+  $BODY$
+LANGUAGE sql STABLE;
 ```
