@@ -71,6 +71,7 @@ NOT DEFERRABLE;
 CREATE VIEW v_person AS
 SELECT id, f_name, l_name, b_day, email, phone, meta FROM person;
 
+CREATE VIEW v_friends AS SELECT person_id, contact_id FROM contact;
 
 CREATE VIEW messages AS
 SELECT timestamp, sender, recipient, content 
