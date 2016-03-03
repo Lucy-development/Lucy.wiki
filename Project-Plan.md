@@ -18,6 +18,7 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 ## Projektiplaan
 
 1. Etapp
+
 * Koodirepositooriumi ülesseadmine (1p)
 * Prototüüp (3p)
 
