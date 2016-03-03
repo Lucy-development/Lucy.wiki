@@ -124,4 +124,12 @@ AS
     SELECT contact_id FROM v_friends WHERE person_id = in_id;
   $BODY$
 LANGUAGE sql STABLE;
+
+CREATE OR REPLACE FUNCTION messages_by_sender_id(in_id INTEGER)
+  RETURNS TABLE(timestamp_ TIMESTAMP,sender INTEGER,recipient INTEGER, content_ VARCHAR)
+AS
+  $BODY$
+    SELECT * FROM messages WHERE sender = in_id ORDER BY TIMESTAMP DESC NULLS LAST  
+  $BODY$
+LANGUAGE sql STABLE;
 ```
