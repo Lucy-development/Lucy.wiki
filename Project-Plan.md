@@ -15,14 +15,14 @@ Meeskonnas on Kaspar Papli, Priit Paluoja ja Mari Liis Velner.
 Meeskonnas jagunevad rollid vastavalt varasematele kogemustele ja ülesandes vajaminevatele oskustele. Kaspar tegeleb loogika arendamisega, Mari Liis visuaalse poolega ja Priit andmete töötlemisega. Praktiseerides Scrum-meetodit ei piirdu meeskonnaliikmete töö ainult ülalmainitud kategooriatega. Meie projektis on kolm juhti ja otsused võetakse vastu demokraatlikul hääletamisel. Hetkeseisuga panustavad kõik projekti võrdselt ning plaanide kohaselt liikmete töömahus muudatusi projekti jooksul ei toimu. 
 Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna alanud nädala tegevusplaan. Neljapäev ja reede on plaanide realiseerimiseks.
 
-## Projektiplaan
+### Projektiplaan
 
-1. Etapp
+####Esimene etapp
 
 * Koodirepositooriumi ülesseadmine (1p)
 * Prototüüp (3p)
 
-2. Etapp
+Teine etapp
 
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * Projektiplaan (6p)
@@ -35,7 +35,7 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * Andmete surumine (3p)
 * Mitmekeelne kasutajaliides (3p)
 
-3. Etapp
+Kolmas etapp
 
 * Autoriseerimine (st ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 * Automaattestid (6p)
@@ -43,15 +43,15 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * AJAX viited (1p)
 * XML-põhiste keelte kooskasutus (3p)
 
-4. Etapp
+Neljas etapp
 
 * Jõudlustestid (6p)
 * Päringute arvu ja mahu piiramine (6p)
 
-5. Etapp
+Viies etapp
 
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
-6. Etapp
+Kuues etapp
 
-7. Etapp
+Seitsmes etapp
