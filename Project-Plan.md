@@ -1,4 +1,4 @@
-## Kasutatavad kodeerimiskeeled ja tehnoloogiad
+### Kasutatavad kodeerimiskeeled ja tehnoloogiad
 
 * Java (Spark raamistik)
 * HTML5
@@ -8,7 +8,7 @@
 * Andmeformaatidena JSON ja XML
 
 
-## Meeskond
+### Meeskond
 
 Meeskonnas on Kaspar Papli, Priit Paluoja ja Mari Liis Velner. 
 
@@ -46,5 +46,7 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 
 5. Etapp
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+
 6. Etapp
+
 7. Etapp
