@@ -23,6 +23,7 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * Prototüüp (3p)
 
 2. Etapp
+
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * Projektiplaan (6p)
 * Autentimine Facebookis (3p)
@@ -35,6 +36,7 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * Mitmekeelne kasutajaliides (3p)
 
 3. Etapp
+
 * Autoriseerimine (st ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 * Automaattestid (6p)
 * AJAX kasutamine (3p)
@@ -42,10 +44,12 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * XML-põhiste keelte kooskasutus (3p)
 
 4. Etapp
+
 * Jõudlustestid (6p)
 * Päringute arvu ja mahu piiramine (6p)
 
 5. Etapp
+
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
 6. Etapp
