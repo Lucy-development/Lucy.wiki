@@ -13,7 +13,9 @@
 Team members are Kaspar Papli, Priit Paluoja and Mari Liis Velner. 
 
 The roles in the team are applied according to previous experience and necessary skills required by the tasks. The business layer of the application is developed by Kaspar, the presentation layer by Mari Liis and the data layer by Priit. However, because we are implementing the Scrum method, team members’ work is not confined by the forementioned categories.
+
 Our Project has three leaders and all decisions are made by voting. At the moment, all team members are contributing to the Project equally and according to current plans, no changes in the amount of work should appear during the Project for any contributor.
+
 For development purposes we gather on Monday mornings to discuss the tasks for the current week. Thursday and Friday are for executing plans. 
 
 ### Project Plan
