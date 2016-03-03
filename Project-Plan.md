@@ -17,12 +17,12 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 
 ### Projektiplaan
 
-#####Esimene etapp
+**Esimene etapp**
 
 * Koodirepositooriumi ülesseadmine (1p)
 * Prototüüp (3p)
 
-#####Teine etapp
+**Teine etapp**
 
 * Rakenduse ülesseadmine testkeskkonda (6p)
 * Projektiplaan (6p)
@@ -35,7 +35,7 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * Andmete surumine (3p)
 * Mitmekeelne kasutajaliides (3p)
 
-#####Kolmas etapp
+**Kolmas etapp**
 
 * Autoriseerimine (st ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
 * Automaattestid (6p)
@@ -43,15 +43,15 @@ Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna
 * AJAX viited (1p)
 * XML-põhiste keelte kooskasutus (3p)
 
-#####Neljas etapp
+**Neljas etapp**
 
 * Jõudlustestid (6p)
 * Päringute arvu ja mahu piiramine (6p)
 
-#####Viies etapp
+**Viies etapp**
 
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
 
-#####Kuues etapp
+**Kuues etapp**
 
-#####Seitsmes etapp
+**Seitsmes etapp**
