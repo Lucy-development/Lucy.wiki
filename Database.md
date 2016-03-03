@@ -125,19 +125,19 @@ AS
   $BODY$
 LANGUAGE sql STABLE;
 
-CREATE OR REPLACE FUNCTION messages_by_sender_id(in_id INTEGER)
+CREATE OR REPLACE FUNCTION messages_by_sender_id(in_id INTEGER, n INTEGER)
   RETURNS TABLE(timestamp_ TIMESTAMP,sender INTEGER,recipient INTEGER, content_ VARCHAR)
 AS
   $BODY$
-    SELECT * FROM messages WHERE sender = in_id ORDER BY TIMESTAMP DESC NULLS LAST  
+    SELECT * FROM messages WHERE sender = in_id ORDER BY TIMESTAMP DESC NULLS LAST LIMIT n;
   $BODY$
 LANGUAGE sql STABLE;
 
-CREATE OR REPLACE FUNCTION messages_by_recipient_id(in_id INTEGER)
+CREATE OR REPLACE FUNCTION messages_by_recipient_id(in_id INTEGER, n INTEGER)
   RETURNS TABLE(timestamp_ TIMESTAMP,sender INTEGER,recipient INTEGER, content_ VARCHAR)
 AS
   $BODY$
-    SELECT * FROM messages WHERE recipient = in_id ORDER BY TIMESTAMP DESC NULLS LAST  
+    SELECT * FROM messages WHERE recipient = in_id ORDER BY TIMESTAMP DESC NULLS LAST LIMIT n;
   $BODY$
 LANGUAGE sql STABLE;
 ```
