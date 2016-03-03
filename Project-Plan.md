@@ -1,57 +1,58 @@
-### Kasutatavad kodeerimiskeeled ja tehnoloogiad
+### Programming languages and technologies used in project
 
-* Java (Spark raamistik)
+* Java (Spark framework)
 * HTML5
 * CSS
 * JavaScript
 * PostgreSQL
-* Andmeformaatidena JSON ja XML
+* Data formating with JSON and XML
 
 
-### Meeskond
+### Team
 
-Meeskonnas on Kaspar Papli, Priit Paluoja ja Mari Liis Velner. 
+Team members are Kaspar Papli, Priit Paluoja and Mari Liis Velner. 
 
-Meeskonnas jagunevad rollid vastavalt varasematele kogemustele ja ülesandes vajaminevatele oskustele. Kaspar tegeleb loogika arendamisega, Mari Liis visuaalse poolega ja Priit andmete töötlemisega. Praktiseerides Scrum-meetodit ei piirdu meeskonnaliikmete töö ainult ülalmainitud kategooriatega. Meie projektis on kolm juhti ja otsused võetakse vastu demokraatlikul hääletamisel. Hetkeseisuga panustavad kõik projekti võrdselt ning plaanide kohaselt liikmete töömahus muudatusi projekti jooksul ei toimu. 
-Projekti edenemiseks kohtume esmaspäeva hommikul nõupidamiseks, et paika panna alanud nädala tegevusplaan. Neljapäev ja reede on plaanide realiseerimiseks.
+The roles in the team are applied according to previous experience and necessary skills required by the tasks. The business layer of the application is developed by Kaspar, the presentation layer by Mari Liis and the data layer by Priit. However, because we are implementing the Scrum method, team members’ work is not confined by the forementioned categories.
+Our Project has three leaders and all decisions are made by voting. At the moment, all team members are contributing to the Project equally and according to current plans, no changes in the amount of work should appear during the Project for any contributor.
+For development purposes we gather on Monday mornings to discuss the tasks for the current week. Thursday and Friday are for executing plans. 
 
-### Projektiplaan
+### Project Plan
 
-**Esimene etapp**
+**First Phase**
 
-* Koodirepositooriumi ülesseadmine (1p)
-* Prototüüp (3p)
+* Setting up code repository (1p)
+* Prototype (3p)
 
-**Teine etapp**
+**Second Phase**
 
-* Rakenduse ülesseadmine testkeskkonda (6p)
-* Projektiplaan (6p)
-* Autentimine Facebookis (3p)
-* Andmete salvestamine andmebaasi (1p)
-* Andmebaasi andmete esitamine (1p)
-* Agregeeritud andmete esitamine (1p)
-* Meldimise järel näidatakse lehte, millele kasutaja soovis minna (st millele viidati) (1p)
-* JavaScript’ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
-* Andmete surumine (3p)
-* Mitmekeelne kasutajaliides (3p)
+* Set up application in the test environment (6p)
+* Project plan (6p)
+* Facebook authentication (3p)
+* Saving data to database (1p)
+* Retrieving and displaying data from database (1p)
+* Retrieving and displaying aggregated data from database (1p)
+* User is directed to main page after login (1p)
+* JavaScript is used for making changes in the web page in response to user's actions (1p)
+* Data push (3p)
+* Multilingual user interface (3p)
 
-**Kolmas etapp**
+**Third Phase**
 
-* Autoriseerimine (st ainult meldinutele kättesaadav funktsionaalsus ja sisu) (3p)
-* Automaattestid (6p)
-* AJAX kasutamine (3p)
-* AJAX viited (1p)
-* XML-põhiste keelte kooskasutus (3p)
+* Authorization (3p)
+* Automated testing (6p)
+* AJAX utilization (3p)
+* AJAX bookmarks (1p)
+* Merging XML-based languages (3p)
 
-**Neljas etapp**
+**Fourth Phase**
 
-* Jõudlustestid (6p)
-* Päringute arvu ja mahu piiramine (6p)
+* Performance tests (6p)
+* Limit the number and size of queries (6p)
 
-**Viies etapp**
+**Fifth Phase**
 
-* Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3p)
+* Some functionalities available in offline mode (3p)
 
-**Kuues etapp**
+**Sixth Phase**
 
-**Seitsmes etapp**
+**Seventh Phase**
