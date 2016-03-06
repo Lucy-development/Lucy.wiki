@@ -37,12 +37,12 @@ For development purposes we gather on Monday mornings to discuss the tasks for t
 * JavaScript is used for making changes in the web page in response to user's actions (1p)
 * Data push (3p)
 * Multilingual user interface (3p)
+* AJAX utilization (3p)
 
 **Third Phase**
 
 * Authorization (3p)
 * Automated testing (6p)
-* AJAX utilization (3p)
 * AJAX bookmarks (1p)
 * Merging XML-based languages (3p)
 
