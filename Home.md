@@ -1,6 +1,8 @@
 # Welcome to the Lucy wiki!
 
-We are aware that the HTML validator presents the following error in case of login.html: _Element fb:login-button not allowed as child of element div in this context. (Suppressing further errors from this subtree.)_ 
+We are aware that the HTML validator presents the following errors with login.html: _Element fb:login-button not allowed as child of element div in this context and _Element name fb:login-button cannot be represented as XML 1.0_
+
+As the Facebook login is one of the graded tasks and Facebook only offers this html as a way to authenticate we ignore the given error.  
 
 ## For the 2. phase we have done the following:
 
