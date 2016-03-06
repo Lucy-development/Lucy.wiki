@@ -26,4 +26,4 @@ JavaScript is used for making changes in the web page in response to user's acti
 
 [Multilingual user interface](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/js/languages.js)
 
-AJAX utilization
+AJAX utilization: Authenticate with Facebook (by clicking the Facebook login button) on /login page. A user access token is requested from Facebook and this token along with the user's Facebook ID is sent to Lucy's webserver via a XMLHTTPRequest (fb_login.js) where the token is validated. No data is sent back to the client, client uses only the HTTP response code to act appropriately.
