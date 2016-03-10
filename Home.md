@@ -6,24 +6,24 @@ As the Facebook login is one of the graded tasks and Facebook only offers this h
 
 ## For the 2. phase we have done the following:
 
-Set up application in the test environment, available at Heroku: [Lucy](lucy-messaging.herokuapp.com)
+3.5 Set up application in the test environment, available at Heroku: [Lucy](lucy-messaging.herokuapp.com)
 
-[Project plan](https://github.com/PriitPaluoja/Lucy/wiki/Project-Plan)
+3.6 [Project plan](https://github.com/PriitPaluoja/Lucy/wiki/Project-Plan)
 
-[Facebook authentication](https://github.com/PriitPaluoja/Lucy/tree/master/core/src/main/java/authentication/facebook)
+2.3 [Facebook authentication](https://github.com/PriitPaluoja/Lucy/tree/master/core/src/main/java/authentication/facebook)
 
-Saving data to [database](https://github.com/PriitPaluoja/Lucy/wiki/Database)
+1.1 Saving data to [database](https://github.com/PriitPaluoja/Lucy/wiki/Database)
 
-[Retrieving](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java) and displaying data from database
+1.2 [Retrieving](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java) and displaying data from database
 
-Retrieving and [displaying](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/ChatWebSocketHandler.java) aggregated data from database
+1.3 Retrieving and [displaying](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/ChatWebSocketHandler.java) aggregated data from database
 
-User is directed to main page after login
+1.8 User is directed to main page after login
 
-Data push
+2.1 Data push
 
-JavaScript is used for making changes in the web page in response to user's actions 
+1.4 JavaScript is used for making changes in the web page in response to user's actions 
 
-[Multilingual user interface](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/js/languages.js)
+2.8 [Multilingual user interface](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/js/languages.js)
 
-AJAX utilization: Authenticate with Facebook (by clicking the Facebook login button) on /login page. A user access token is requested from Facebook and this token along with the user's Facebook ID is sent to Lucy's webserver via a XMLHTTPRequest (fb_login.js) where the token is validated. No data is sent back to the client, client uses only the HTTP response code to act appropriately.
+2.4 AJAX utilization: Authenticate with Facebook (by clicking the Facebook login button) on /login page. A user access token is requested from Facebook and this token along with the user's Facebook ID is sent to Lucy's webserver via a XMLHTTPRequest (fb_login.js) where the token is validated. No data is sent back to the client, client uses only the HTTP response code to act appropriately.
