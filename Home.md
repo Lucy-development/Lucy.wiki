@@ -20,7 +20,7 @@ As the Facebook login is one of the graded tasks and Facebook only offers this h
 
 1.8 User is directed to main page after login
 
-2.1 Data push
+2.1 Data push (WebSocket)
 
 1.4 JavaScript is used for making changes in the web page in response to user's actions 
 
