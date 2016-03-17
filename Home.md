@@ -27,3 +27,10 @@ As the Facebook login is one of the graded tasks and Facebook only offers this h
 2.8 [Multilingual user interface](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/js/languages.js)
 
 2.4 AJAX utilization: Authenticate with Facebook (by clicking the Facebook login button) on /login page. A user access token is requested from Facebook and this token along with the user's Facebook ID is sent to Lucy's webserver via a XMLHTTPRequest (fb_login.js) where the token is validated. No data is sent back to the client, client uses only the HTTP response code to act appropriately.
+
+## For the 3. phase we have done the following:
+
+2.7 Using [XML](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/db.xml) to hold application data in class [DatabaseManager.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java)
+
+
+
