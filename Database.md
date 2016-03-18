@@ -140,13 +140,4 @@ AS
     SELECT * FROM messages WHERE recipient = in_id ORDER BY TIMESTAMP DESC NULLS LAST LIMIT n;
   $BODY$
 LANGUAGE sql STABLE;
-
-
-CREATE OR REPLACE FUNCTION insert_sent_message(timestamp_ timestamp, sender_ INTEGER, recipient_ INTEGER, content_ VARCHAR, meta_ VARCHAR)
-  RETURNS VOID
-AS
-  $BODY$
-    INSERT INTO message(timestamp, sender, recipient, content, meta) VALUES (timestamp_, sender_, recipient_, content_, meta_)
-  $BODY$
-LANGUAGE sql STABLE;
 ```
