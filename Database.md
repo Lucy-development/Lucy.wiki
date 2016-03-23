@@ -140,4 +140,13 @@ AS
     SELECT * FROM messages WHERE recipient = in_id ORDER BY TIMESTAMP DESC NULLS LAST LIMIT n;
   $BODY$
 LANGUAGE sql STABLE;
+
+CREATE FUNCTION insert_sent_message(_timestamp TIMESTAMP, _sender INTEGER, _recipient INTEGER, _content VARCHAR(10000), _meta VARCHAR(200))
+  RETURNS void AS
+  $BODY$
+      BEGIN
+INSERT INTO message(timestamp, sender, recipient, content, meta)VALUES (_timestamp, _sender, _recipient, _content, _meta);
+      END;
+  $BODY$
+  LANGUAGE 'plpgsql' VOLATILE;
 ```
