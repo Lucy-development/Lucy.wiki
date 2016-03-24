@@ -145,8 +145,18 @@ CREATE FUNCTION insert_sent_message(_timestamp TIMESTAMP, _sender INTEGER, _reci
   RETURNS void AS
   $BODY$
       BEGIN
-INSERT INTO message(timestamp, sender, recipient, content, meta)VALUES (_timestamp, _sender, _recipient, _content, _meta);
+      INSERT INTO message(timestamp, sender, recipient, content, meta)VALUES (_timestamp, _sender, _recipient, _content, _meta);
       END;
   $BODY$
   LANGUAGE 'plpgsql' VOLATILE;
+
+CREATE FUNCTION insert_person(_f_name VARCHAR(100),_l_name VARCHAR(100),_b_day DATE,_email VARCHAR (254),_phone VARCHAR(50),_meta VARCHAR(200))
+  RETURNS void AS
+  $BODY$
+      BEGIN
+      INSERT INTO person(f_name,l_name,b_day,email,phone,meta)VALUES (_f_name,_l_name,_b_day,_email,_phone,_meta);
+      END;
+  $BODY$
+  LANGUAGE 'plpgsql' VOLATILE;
+
 ```
