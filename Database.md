@@ -85,6 +85,7 @@ INNER JOIN person ON (message.recipient = person.id)
 WHERE person.b_day = CURRENT_DATE;
 
 
+
 CREATE OR REPLACE FUNCTION person_by_email(in_email VARCHAR)
   RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
 AS
@@ -94,6 +95,7 @@ AS
 LANGUAGE sql STABLE ;
 
 
+
 CREATE OR REPLACE FUNCTION person_by_id(in_id INTEGER)
   RETURNS TABLE(id INTEGER,f_name VARCHAR,l_name VARCHAR,b_day DATE, email VARCHAR, phone VARCHAR, meta VARCHAR)
 AS
@@ -101,6 +103,7 @@ AS
     SELECT * FROM v_person WHERE id = in_id;
   $BODY$
 LANGUAGE sql STABLE ;
+
 
 
 CREATE OR REPLACE FUNCTION messages_today_by(person_id INTEGER)
@@ -117,6 +120,8 @@ AS
   $BODY$
 LANGUAGE sql STABLE ;
 
+
+
 CREATE OR REPLACE FUNCTION person_friends(in_id INTEGER)
   RETURNS TABLE(contact_id INTEGER)
 AS
@@ -124,6 +129,8 @@ AS
     SELECT contact_id FROM v_friends WHERE person_id = in_id;
   $BODY$
 LANGUAGE sql STABLE;
+
+
 
 CREATE OR REPLACE FUNCTION messages_by_sender_id(in_id INTEGER, n INTEGER)
   RETURNS TABLE(timestamp_ TIMESTAMP,sender INTEGER,recipient INTEGER, content_ VARCHAR)
@@ -133,6 +140,8 @@ AS
   $BODY$
 LANGUAGE sql STABLE;
 
+
+
 CREATE OR REPLACE FUNCTION messages_by_recipient_id(in_id INTEGER, n INTEGER)
   RETURNS TABLE(timestamp_ TIMESTAMP,sender INTEGER,recipient INTEGER, content_ VARCHAR)
 AS
@@ -140,6 +149,8 @@ AS
     SELECT * FROM messages WHERE recipient = in_id ORDER BY TIMESTAMP DESC NULLS LAST LIMIT n;
   $BODY$
 LANGUAGE sql STABLE;
+
+
 
 CREATE FUNCTION insert_sent_message(_timestamp TIMESTAMP, _sender INTEGER, _recipient INTEGER, _content VARCHAR(10000), _meta VARCHAR(200))
   RETURNS void AS
@@ -149,6 +160,8 @@ CREATE FUNCTION insert_sent_message(_timestamp TIMESTAMP, _sender INTEGER, _reci
       END;
   $BODY$
   LANGUAGE 'plpgsql' VOLATILE;
+
+
 
 CREATE FUNCTION insert_person(_f_name VARCHAR(100),_l_name VARCHAR(100),_b_day DATE,_email VARCHAR (254),_phone VARCHAR(50),_meta VARCHAR(200))
   RETURNS void AS
