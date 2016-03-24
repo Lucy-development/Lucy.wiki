@@ -36,4 +36,4 @@ As the Facebook login is one of the graded tasks and Facebook only offers this h
 Best practices: now data is being inserted into the database via procedures. For that a procedure "insert_person" and "insert_sent_message" has been created. They are being used in class [DatabaseManager](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java) by methods insertPersonIntoDb and insertSentMessageIntoDb. 
 
 
-2.5 Added Google Maps to [web page](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html)
+2.5 Added Google Maps to [Lucy](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html)
