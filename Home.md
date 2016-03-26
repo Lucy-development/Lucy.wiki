@@ -36,7 +36,13 @@ As the Facebook login is one of the graded tasks and Facebook only offers this h
 Best practices: now data is being inserted into the database via procedures. For that a procedure "insert_person" and "insert_sent_message" has been created. They are being used in class [DatabaseManager](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java) by methods insertPersonIntoDb and insertSentMessageIntoDb. 
 
 
-2.5 Added Google Maps to [Lucy](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html)
+2.5 Added Google Maps to [Lucy](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html) (It can be accessed from main page (under options))
 
 
 1.5 Asynchronous JavaScript loading in [index.html] (https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/index.html) (lines 8-11)
+
+
+1.6 Interactive help by jQuery tooltips in the main page
+
+
+2.9 Authentication is now mandatory
