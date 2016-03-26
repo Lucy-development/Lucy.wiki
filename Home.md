@@ -37,3 +37,5 @@ Best practices: now data is being inserted into the database via procedures. For
 
 
 2.5 Added Google Maps to [Lucy](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html)
+
+1.5 Asynchronous JavaScript loading in [index.html] (lines 8-11)(https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/index.html)
