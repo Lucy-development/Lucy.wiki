@@ -48,4 +48,5 @@ Best practices: now data is being inserted into the database via procedures. For
 2.9 Authentication is now mandatory
 
 
-1.9 CDN support added
+
+1.9 Now using [CDN] (https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/js/cdn.js) for loading jQueryed
