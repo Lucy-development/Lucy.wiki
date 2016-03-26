@@ -46,3 +46,6 @@ Best practices: now data is being inserted into the database via procedures. For
 
 
 2.9 Authentication is now mandatory
+
+
+1.9 CDN support added
