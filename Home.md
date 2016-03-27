@@ -1,9 +1,5 @@
 # Welcome to the Lucy wiki!
 
-We are aware that the HTML validator presents the following errors with login.html: _Element fb:login-button not allowed as child of element div in this context and _Element name fb:login-button cannot be represented as XML 1.0_
-
-As the Facebook login is one of the graded tasks and Facebook only offers this html as a way to authenticate we ignore the given error.  
-
 ## For the 2. phase we have done the following:
 
 3.5 Set up application in the test environment, available at Heroku: [Lucy](lucy-messaging.herokuapp.com)
@@ -48,5 +44,14 @@ Best practices: now data is being inserted into the database via procedures. For
 2.9 Authentication is now mandatory
 
 
-
 1.9 Now using [CDN] (https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/js/cdn.js) for loading jQuery
+
+Window sizes are fixed and Lucy should now conform to WCAG 2.0 AA standard. 
+
+## Validator errors
+
+1. We are aware that the HTML validator presents the following errors with login.html: _Element fb:login-button not allowed as child of element div in this context and _Element name fb:login-button cannot be represented as XML 1.0_
+
+As the Facebook login is one of the graded tasks and Facebook only offers this html as a way to authenticate we ignore the given error.  
+
+2. The CSS validator gives errors with function calc() which appears to be a bug in the validator: https://www.w3.org/Bugs/Public/show_bug.cgi?id=18913 We are using the calc() function with correct syntax and the bug indicates that the function is not supported by the validator.
