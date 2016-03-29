@@ -3,6 +3,9 @@
 
 ## Code (PostgreSQL)
 ```sql
+/*DROP SCHEMA public CASCADE;
+CREATE SCHEMA public;*/
+
 CREATE SEQUENCE public.message_id_seq;
 
 CREATE TABLE public.message (
@@ -28,13 +31,15 @@ CREATE TABLE public.person (
   meta   VARCHAR(200),
   CONSTRAINT person_pk PRIMARY KEY (id)
 );
+COMMENT ON COLUMN public.person.id IS 'ID-card';
 
 
 CREATE TABLE public.contact (
+  contact_id VARCHAR(50) NOT NULL,
   person_id  VARCHAR(50) NOT NULL,
-  contact_id VARCHAR(50),
-  CONSTRAINT contact_pk PRIMARY KEY (person_id)
+  CONSTRAINT contact_pk PRIMARY KEY (contact_id)
 );
+COMMENT ON COLUMN public.contact.person_id IS 'ID-card';
 
 
 ALTER TABLE public.contact ADD CONSTRAINT person_contact_fk
@@ -43,7 +48,6 @@ REFERENCES public.person (id)
 ON DELETE NO ACTION
 ON UPDATE NO ACTION
 NOT DEFERRABLE;
-
 
 CREATE VIEW v_person AS
   SELECT
@@ -185,8 +189,8 @@ CREATE FUNCTION insert_friend(person_id_ VARCHAR(50), friend_id_ VARCHAR(50))
   RETURNS VOID AS
 $BODY$
 BEGIN
-  INSERT INTO contact (person_id, contact_id)
-  VALUES (person_id_, friend_id_);
+  INSERT INTO contact (contact_id, person_id)
+  VALUES (friend_id_, person_id_);
 END;
 $BODY$
 LANGUAGE 'plpgsql' VOLATILE;
