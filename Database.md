@@ -179,4 +179,15 @@ BEGIN
 END;
 $BODY$
 LANGUAGE 'plpgsql' VOLATILE;
+
+
+CREATE FUNCTION insert_friend(person_id_ VARCHAR(50), friend_id_ VARCHAR(50))
+  RETURNS VOID AS
+$BODY$
+BEGIN
+  INSERT INTO contact (person_id, contact_id)
+  VALUES (person_id_, friend_id_);
+END;
+$BODY$
+LANGUAGE 'plpgsql' VOLATILE;
 ```
