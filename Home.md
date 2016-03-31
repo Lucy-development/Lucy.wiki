@@ -1,6 +1,6 @@
 # Welcome to the Lucy wiki!
 
-## For the 2. phase we have done the following:
+## For the second phase we have done the following:
 
 3.5 Set up application in the test environment, available at Heroku: [Lucy](lucy-messaging.herokuapp.com)
 
@@ -24,15 +24,15 @@
 
 2.4 AJAX utilization: Authenticate with Facebook (by clicking the Facebook login button) on /login page. A user access token is requested from Facebook and this token along with the user's Facebook ID is sent to Lucy's webserver via a XMLHTTPRequest (fb_login.js) where the token is validated. No data is sent back to the client, client uses only the HTTP response code to act appropriately.
 
-## For the 3. phase we have done the following:
+## For the third phase we have done the following:
 
-2.7 Using [XML](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/db.xml) to hold application data in class [DatabaseManager](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java)
+2.7 Using [XML](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/db.xml) to store application data in class [DatabaseManager](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java)
 
 
 Best practices: now data is being inserted into the database via procedures. For that a procedure "insert_person" and "insert_sent_message" has been created. They are being used in class [DatabaseManager](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/java/data/DatabaseManager.java) by methods insertPersonIntoDb and insertSentMessageIntoDb. 
 
 
-2.5 Added Google Maps to [Lucy](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html) (It can be accessed from main page (under options))
+2.5 Added Google Maps to [Lucy](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/map.html) (it can be accessed from the main page).
 
 
 1.5 Asynchronous JavaScript loading in [index.html] (https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/public/index.html) (lines 8-11)
