@@ -3,8 +3,8 @@
 
 ## Code (PostgreSQL)
 ```sql
-/*DROP SCHEMA public CASCADE;
-CREATE SCHEMA public;*/
+-- DROP SCHEMA public CASCADE;
+-- CREATE SCHEMA public;
 
 
 CREATE TABLE public.message (
@@ -135,7 +135,7 @@ LANGUAGE SQL STABLE;
 
 
 CREATE OR REPLACE FUNCTION messages_by_sender_id(in_id VARCHAR, n INTEGER)
-  RETURNS TABLE(timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR)
+  RETURNS TABLE(id VARCHAR, timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR)
 AS
 $BODY$
 SELECT *
@@ -148,7 +148,7 @@ LANGUAGE SQL STABLE;
 
 
 CREATE OR REPLACE FUNCTION messages_by_recipient_id(in_id VARCHAR, n INTEGER)
-  RETURNS TABLE(timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR)
+  RETURNS TABLE(id VARCHAR, timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR)
 AS
 $BODY$
 SELECT *
