@@ -3,8 +3,8 @@
 
 ## Code (PostgreSQL)
 ```sql
--- DROP SCHEMA public CASCADE;
--- CREATE SCHEMA public;
+--DROP SCHEMA public CASCADE;
+--CREATE SCHEMA public;
 
 
 CREATE TABLE public.message (
@@ -73,7 +73,10 @@ CREATE VIEW v_messages AS
     sender,
     recipient,
     content,
-    meta
+    meta,
+    latitude,
+    longitude,
+    location
   FROM message;
 
 
@@ -135,7 +138,7 @@ LANGUAGE SQL STABLE;
 
 
 CREATE OR REPLACE FUNCTION messages_by_sender_id(in_id VARCHAR, n INTEGER)
-  RETURNS TABLE(id VARCHAR, timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR)
+  RETURNS TABLE(id VARCHAR, timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR, latitude VARCHAR, longitude VARCHAR, location VARCHAR)
 AS
 $BODY$
 SELECT *
@@ -148,7 +151,7 @@ LANGUAGE SQL STABLE;
 
 
 CREATE OR REPLACE FUNCTION messages_by_recipient_id(in_id VARCHAR, n INTEGER)
-  RETURNS TABLE(id VARCHAR, timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR)
+  RETURNS TABLE(id VARCHAR, timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR, latitude VARCHAR, longitude VARCHAR, location VARCHAR)
 AS
 $BODY$
 SELECT *
@@ -162,12 +165,13 @@ LANGUAGE SQL STABLE;
 
 CREATE FUNCTION insert_sent_message(_id      VARCHAR, _timestamp TIMESTAMP, _sender VARCHAR, _recipient VARCHAR,
                                     _content VARCHAR(10000),
-                                    _meta    VARCHAR(200))
+                                    _meta    VARCHAR(200), latitude VARCHAR(100), longitude VARCHAR(100),
+                                    location VARCHAR(100))
   RETURNS VOID AS
 $BODY$
 BEGIN
-  INSERT INTO message (id, timestamp, sender, recipient, content, meta)
-  VALUES (_id, _timestamp, _sender, _recipient, _content, _meta);
+  INSERT INTO message (id, timestamp, sender, recipient, content, meta, latitude, longitude, location)
+  VALUES (_id, _timestamp, _sender, _recipient, _content, _meta, _latitude, _longitude, _location);
 END;
 $BODY$
 LANGUAGE 'plpgsql' VOLATILE;
