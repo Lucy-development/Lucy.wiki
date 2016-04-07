@@ -3,8 +3,8 @@
 
 ## Code (PostgreSQL)
 ```sql
---DROP SCHEMA public CASCADE;
---CREATE SCHEMA public;
+-- DROP SCHEMA public CASCADE;
+-- CREATE SCHEMA public;
 
 
 CREATE TABLE public.message (
@@ -165,8 +165,8 @@ LANGUAGE SQL STABLE;
 
 CREATE FUNCTION insert_sent_message(_id      VARCHAR, _timestamp TIMESTAMP, _sender VARCHAR, _recipient VARCHAR,
                                     _content VARCHAR(10000),
-                                    _meta    VARCHAR(200), latitude VARCHAR(100), longitude VARCHAR(100),
-                                    location VARCHAR(100))
+                                    _meta    VARCHAR(200), _latitude VARCHAR(100), _longitude VARCHAR(100),
+                                    _location VARCHAR(100))
   RETURNS VOID AS
 $BODY$
 BEGIN
