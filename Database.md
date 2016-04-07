@@ -6,20 +6,20 @@
 /*DROP SCHEMA public CASCADE;
 CREATE SCHEMA public;*/
 
-CREATE SEQUENCE public.message_id_seq;
 
 CREATE TABLE public.message (
-  id        INTEGER   NOT NULL DEFAULT nextval('public.message_id_seq'),
-  timestamp TIMESTAMP NOT NULL,
+  id        VARCHAR(50) NOT NULL,
+  timestamp TIMESTAMP   NOT NULL,
   sender    VARCHAR(50),
   recipient VARCHAR(50),
   content   VARCHAR(10000),
   meta      VARCHAR(200),
+  longitude VARCHAR(100),
+  latitude  VARCHAR(100),
+  location  VARCHAR(100),
   CONSTRAINT message_pk PRIMARY KEY (id)
 );
 
-
-ALTER SEQUENCE public.message_id_seq OWNED BY public.message.id;
 
 CREATE TABLE public.person (
   id     VARCHAR(50) NOT NULL,
@@ -31,7 +31,6 @@ CREATE TABLE public.person (
   meta   VARCHAR(200),
   CONSTRAINT person_pk PRIMARY KEY (id)
 );
-COMMENT ON COLUMN public.person.id IS 'ID-card';
 
 
 CREATE TABLE public.contact (
@@ -39,7 +38,6 @@ CREATE TABLE public.contact (
   person_id  VARCHAR(50) NOT NULL,
   CONSTRAINT contact_pk PRIMARY KEY (contact_id)
 );
-COMMENT ON COLUMN public.contact.person_id IS 'ID-card';
 
 
 ALTER TABLE public.contact ADD CONSTRAINT person_contact_fk
@@ -70,6 +68,7 @@ CREATE VIEW v_friends AS
 
 CREATE VIEW v_messages AS
   SELECT
+    id,
     timestamp,
     sender,
     recipient,
@@ -161,13 +160,14 @@ $BODY$
 LANGUAGE SQL STABLE;
 
 
-CREATE FUNCTION insert_sent_message(_timestamp TIMESTAMP, _sender VARCHAR, _recipient VARCHAR, _content VARCHAR(10000),
-                                    _meta      VARCHAR(200))
+CREATE FUNCTION insert_sent_message(_id      VARCHAR, _timestamp TIMESTAMP, _sender VARCHAR, _recipient VARCHAR,
+                                    _content VARCHAR(10000),
+                                    _meta    VARCHAR(200))
   RETURNS VOID AS
 $BODY$
 BEGIN
-  INSERT INTO message (timestamp, sender, recipient, content, meta)
-  VALUES (_timestamp, _sender, _recipient, _content, _meta);
+  INSERT INTO message (id, timestamp, sender, recipient, content, meta)
+  VALUES (_id, _timestamp, _sender, _recipient, _content, _meta);
 END;
 $BODY$
 LANGUAGE 'plpgsql' VOLATILE;
