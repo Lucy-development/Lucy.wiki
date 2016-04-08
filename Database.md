@@ -7,7 +7,6 @@
 -- CREATE SCHEMA public;
 
 
-
 CREATE TABLE public.message (
                 id VARCHAR(50) NOT NULL,
                 timestamp TIMESTAMP NOT NULL,
@@ -35,21 +34,24 @@ CREATE TABLE public.person (
 COMMENT ON COLUMN public.person.id IS 'ID-card';
 
 
+CREATE SEQUENCE public.contact_id_seq;
+
 CREATE TABLE public.contact (
+                id INTEGER NOT NULL DEFAULT nextval('public.contact_id_seq'),
                 contact_id VARCHAR(50) NOT NULL,
                 person_id VARCHAR(50) NOT NULL,
-                CONSTRAINT contact_pk PRIMARY KEY (contact_id)
+                CONSTRAINT contact_pk PRIMARY KEY (id)
 );
-COMMENT ON COLUMN public.contact.person_id IS 'ID-card';
 
+
+ALTER SEQUENCE public.contact_id_seq OWNED BY public.contact.id;
 
 ALTER TABLE public.contact ADD CONSTRAINT person_contact_fk
-FOREIGN KEY (contact_id)
+FOREIGN KEY (person_id)
 REFERENCES public.person (id)
 ON DELETE NO ACTION
 ON UPDATE NO ACTION
 NOT DEFERRABLE;
-
 CREATE VIEW v_person AS
   SELECT
     id,
