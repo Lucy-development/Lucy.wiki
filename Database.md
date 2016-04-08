@@ -1,5 +1,5 @@
 ## Schema
-![Lucy database ver 0.1](http://kodu.ut.ee/~ppaluoja/lucy/db9.JPG)
+![Lucy database ver 0.1](http://kodu.ut.ee/~ppaluoja/lucy/db10.JPG)
 
 ## Code (PostgreSQL)
 ```sql
