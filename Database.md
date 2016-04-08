@@ -7,41 +7,44 @@
 -- CREATE SCHEMA public;
 
 
+
 CREATE TABLE public.message (
-  id        VARCHAR(50) NOT NULL,
-  timestamp TIMESTAMP   NOT NULL,
-  sender    VARCHAR(50),
-  recipient VARCHAR(50),
-  content   VARCHAR(10000),
-  meta      VARCHAR(200),
-  longitude VARCHAR(100),
-  latitude  VARCHAR(100),
-  location  VARCHAR(100),
-  CONSTRAINT message_pk PRIMARY KEY (id)
+                id VARCHAR(50) NOT NULL,
+                timestamp TIMESTAMP NOT NULL,
+                sender VARCHAR(50),
+                recipient VARCHAR(50),
+                content VARCHAR(10000),
+                meta VARCHAR(200),
+                longitude VARCHAR(100),
+                latitude VARCHAR(100),
+                location VARCHAR(100),
+                CONSTRAINT message_pk PRIMARY KEY (id)
 );
 
 
 CREATE TABLE public.person (
-  id     VARCHAR(50) NOT NULL,
-  f_name VARCHAR(100),
-  l_name VARCHAR(100),
-  b_day  DATE,
-  email  VARCHAR(254),
-  phone  VARCHAR(50),
-  meta   VARCHAR(200),
-  CONSTRAINT person_pk PRIMARY KEY (id)
+                id VARCHAR(50) NOT NULL,
+                f_name VARCHAR(100),
+                l_name VARCHAR(100),
+                b_day DATE,
+                email VARCHAR(254),
+                phone VARCHAR(50),
+                meta VARCHAR(200),
+                CONSTRAINT person_pk PRIMARY KEY (id)
 );
+COMMENT ON COLUMN public.person.id IS 'ID-card';
 
 
 CREATE TABLE public.contact (
-  contact_id VARCHAR(50) NOT NULL,
-  person_id  VARCHAR(50) NOT NULL,
-  CONSTRAINT contact_pk PRIMARY KEY (contact_id)
+                contact_id VARCHAR(50) NOT NULL,
+                person_id VARCHAR(50) NOT NULL,
+                CONSTRAINT contact_pk PRIMARY KEY (contact_id)
 );
+COMMENT ON COLUMN public.contact.person_id IS 'ID-card';
 
 
 ALTER TABLE public.contact ADD CONSTRAINT person_contact_fk
-FOREIGN KEY (person_id)
+FOREIGN KEY (contact_id)
 REFERENCES public.person (id)
 ON DELETE NO ACTION
 ON UPDATE NO ACTION
