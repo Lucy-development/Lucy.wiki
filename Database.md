@@ -8,39 +8,38 @@
 
 
 CREATE TABLE public.message (
-                id VARCHAR(50) NOT NULL,
-                timestamp TIMESTAMP NOT NULL,
-                sender VARCHAR(50),
-                recipient VARCHAR(50),
-                content VARCHAR(10000),
-                meta VARCHAR(200),
-                longitude VARCHAR(100),
-                latitude VARCHAR(100),
-                location VARCHAR(100),
-                CONSTRAINT message_pk PRIMARY KEY (id)
+  id        VARCHAR(50) NOT NULL,
+  timestamp TIMESTAMP   NOT NULL,
+  sender    VARCHAR(50),
+  recipient VARCHAR(50),
+  content   VARCHAR(10000),
+  meta      VARCHAR(200),
+  longitude VARCHAR(100),
+  latitude  VARCHAR(100),
+  location  VARCHAR(100),
+  CONSTRAINT message_pk PRIMARY KEY (id)
 );
 
 
 CREATE TABLE public.person (
-                id VARCHAR(50) NOT NULL,
-                f_name VARCHAR(100),
-                l_name VARCHAR(100),
-                b_day DATE,
-                email VARCHAR(254),
-                phone VARCHAR(50),
-                meta VARCHAR(200),
-                CONSTRAINT person_pk PRIMARY KEY (id)
+  id     VARCHAR(50) NOT NULL,
+  f_name VARCHAR(100),
+  l_name VARCHAR(100),
+  b_day  DATE,
+  email  VARCHAR(254),
+  phone  VARCHAR(50),
+  meta   VARCHAR(200),
+  CONSTRAINT person_pk PRIMARY KEY (id)
 );
-COMMENT ON COLUMN public.person.id IS 'ID-card';
 
 
 CREATE SEQUENCE public.contact_id_seq;
 
 CREATE TABLE public.contact (
-                id INTEGER NOT NULL DEFAULT nextval('public.contact_id_seq'),
-                contact_id VARCHAR(50) NOT NULL,
-                person_id VARCHAR(50) NOT NULL,
-                CONSTRAINT contact_pk PRIMARY KEY (id)
+  id         INTEGER     NOT NULL DEFAULT nextval('public.contact_id_seq'),
+  contact_id VARCHAR(50) NOT NULL,
+  person_id  VARCHAR(50) NOT NULL,
+  CONSTRAINT contact_pk PRIMARY KEY (id)
 );
 
 
@@ -168,9 +167,9 @@ $BODY$
 LANGUAGE SQL STABLE;
 
 
-CREATE FUNCTION insert_sent_message(_id      VARCHAR, _timestamp TIMESTAMP, _sender VARCHAR, _recipient VARCHAR,
-                                    _content VARCHAR(10000),
-                                    _meta    VARCHAR(200), _latitude VARCHAR(100), _longitude VARCHAR(100),
+CREATE FUNCTION insert_sent_message(_id       VARCHAR, _timestamp TIMESTAMP, _sender VARCHAR, _recipient VARCHAR,
+                                    _content  VARCHAR(10000),
+                                    _meta     VARCHAR(200), _latitude VARCHAR(100), _longitude VARCHAR(100),
                                     _location VARCHAR(100))
   RETURNS VOID AS
 $BODY$
