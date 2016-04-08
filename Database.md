@@ -203,4 +203,14 @@ BEGIN
 END;
 $BODY$
 LANGUAGE 'plpgsql' VOLATILE;
+
+
+CREATE OR REPLACE FUNCTION delete_all_contacts(person_id_ VARCHAR)
+  RETURNS VOID
+AS
+$BODY$  BEGIN
+  DELETE FROM contact
+  WHERE person_id = person_id_;
+END;$BODY$
+LANGUAGE plpgsql VOLATILE;
 ```
