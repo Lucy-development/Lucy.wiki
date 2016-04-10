@@ -49,9 +49,7 @@ Best practices: now data is being inserted into the database via procedures. For
 Window sizes are fixed and Lucy should now conform to WCAG 2.0 AA standard. 
 
 ## For the fourth phase we have done the following:
-* Fixed HTML Facebook validator errors in login.html
-* Changed front-end
-* Refactored back-end
+Fixed Facebook-related HTML validator errors in login.html, refactored and prepared code for adding new functionalities, started implementing a system for managing users' contacts, improved and refactored front-end code.
 
 ## Validator errors
 
