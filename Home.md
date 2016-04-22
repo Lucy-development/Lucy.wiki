@@ -57,10 +57,15 @@ For this phase we focused on implementing functionality. We have successfully ad
 
 As of this phase we have implemented:
 1) Send and receive messages
+
 2) See message history
+
 3) Change Lucy's theme
+
 4) Show location where message was sent
+
 5) See contacts who have sent messages to us.
+
 
 ## Validator errors
 
