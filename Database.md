@@ -221,7 +221,7 @@ AS
 $BODY$
 SELECT *
 FROM v_messages
-WHERE recipient = in_id
+WHERE recipient = in_id OR sender = in_id
 ORDER BY TIMESTAMP DESC NULLS LAST
 LIMIT to_
 OFFSET from_;
