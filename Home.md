@@ -56,6 +56,7 @@ Fixed Facebook-related HTML validator errors in login.html, refactored and prepa
 For this phase we focused on implementing functionality. We have successfully added ability for user to change Lucy's theme, see dynamically message history, see people who have contacted with her/him and see location where message was sent.
 
 As of this phase we have implemented:
+
 1) Send and receive messages
 
 2) See message history
