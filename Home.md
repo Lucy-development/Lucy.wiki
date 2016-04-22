@@ -51,6 +51,17 @@ Window sizes are fixed and Lucy should now conform to WCAG 2.0 AA standard.
 ## For the fourth phase we have done the following:
 Fixed Facebook-related HTML validator errors in login.html, refactored and prepared code for adding new functionalities, started implementing a system for managing users' contacts, improved and refactored front-end code.
 
+## For the fifth phase we have done the following:
+
+For this phase we focused on implementing functionality. We have successfully added ability for user to change Lucy's theme, see dynamically message history, see people who have contacted with her/him and see location where message was sent.
+
+As of this phase we have implemented:
+1) Send and receive messages
+2) See message history
+3) Change Lucy's theme
+4) Show location where message was sent
+5) See contacts who have sent messages to us.
+
 ## Validator errors
 
 1. The CSS validator gives errors with function calc() which appears to be a bug in the validator: https://www.w3.org/Bugs/Public/show_bug.cgi?id=18913 We are using the calc() function with correct syntax and the bug indicates that the function is not supported by the validator.
