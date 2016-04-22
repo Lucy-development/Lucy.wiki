@@ -212,4 +212,19 @@ $BODY$  BEGIN
   WHERE person_id = person_id_;
 END;$BODY$
 LANGUAGE plpgsql VOLATILE;
+
+
+CREATE OR REPLACE FUNCTION messages_by_interval(in_id VARCHAR, from_ INTEGER, to_ INTEGER)
+  RETURNS TABLE(id VARCHAR,
+  timestamp_ TIMESTAMP, sender VARCHAR, recipient VARCHAR, content VARCHAR, meta VARCHAR, latitude VARCHAR, longitude VARCHAR, location VARCHAR)
+AS
+$BODY$
+SELECT *
+FROM v_messages
+WHERE recipient = in_id
+ORDER BY TIMESTAMP DESC NULLS LAST
+LIMIT to_
+OFFSET from_;
+$BODY$
+LANGUAGE SQL STABLE;
 ```
