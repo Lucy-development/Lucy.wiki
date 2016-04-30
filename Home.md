@@ -70,9 +70,10 @@ As of this phase we have implemented:
 ## For the sixth phase we have done the following:
 3.3 Automated tests. 
 To use automated tests: 
-1) Download repository
-
-2) Add email address where to send reports to [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml)
+* Download repository
+* Add email address where to send reports to [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml)
+* Run testLucy() in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
+* If you prefer to save report locally then uncomment 149 and comment line 148 in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
 
 ## Validator errors
 
