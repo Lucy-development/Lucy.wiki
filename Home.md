@@ -67,6 +67,10 @@ As of this phase we have implemented:
 
 5) Seeing contacts who have sent messages to us.
 
+## For the sixth phase we have done the following:
+3.3 Automated tests. To use automated tests: 
+1) Download repository
+2) Add email address where to send reports to [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml)
 
 ## Validator errors
 
