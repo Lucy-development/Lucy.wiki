@@ -68,12 +68,12 @@ As of this phase we have implemented:
 5) Seeing contacts who have sent messages to us.
 
 ## For the sixth phase we have done the following:
-3.3 Automated tests. 
+3.3 Automated tests. At time of the upload the following report was generated: [results.pdf](http://kodu.ut.ee/~ppaluoja/lucy/report/results.pdf)
 To use automated tests: 
 * Download repository
-* Add email address where to send reports to [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml) (under receiver)
+* Add email address where to send report into [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml) (under receiver)
 * Run testLucy() in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
-* If you prefer to save report locally then uncomment 149 and comment line 148 in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
+* If you prefer to save report locally then uncomment line 149 and comment line 148 in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
 
 ## Validator errors
 
