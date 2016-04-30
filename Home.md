@@ -71,7 +71,7 @@ As of this phase we have implemented:
 3.3 Automated tests. 
 To use automated tests: 
 * Download repository
-* Add email address where to send reports to [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml)
+* Add email address where to send reports to [mail.xml](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/resources/mail.xml) (under receiver)
 * Run testLucy() in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
 * If you prefer to save report locally then uncomment 149 and comment line 148 in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
 
