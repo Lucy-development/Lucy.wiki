@@ -1,4 +1,4 @@
-Kasutasime optimeerimiseks Google PageSpeed tööriista.
+Kasutasime optimeerimiseks Google PageSpeed, Pingdom ja Google Chrome'i arendaja tööriistu. Lisaks kasutasime Google Developers andmebaasist erinevaid õpetusi ja juhiseid.
 
 ## Algne seisund
 
@@ -88,8 +88,8 @@ PageSpeed hinnangud:
 * Mobile - 74/100
 * Desktop - 90/100
 
-Lehe laadimiseks kulunud aeg: 266 ms  
-Lehe laadimiseks vajalike HTTP päringute arv: 7
+Lehe laadimiseks kulunud aeg (ilma cache'ita): 266 ms  
+Lehe laadimiseks vajalike HTTP päringute arv (ilma cache'ita): 7
 
 Alla laetud elemendid (6):  
 1. index.html (2.3 kB, 26 ms)  
