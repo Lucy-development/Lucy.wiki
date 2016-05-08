@@ -77,6 +77,7 @@ To use automated tests:
 * Run testLucy() in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
 * If you prefer to save report locally then uncomment line 149 and comment line 148 in [TestFunctionality.java](https://github.com/PriitPaluoja/Lucy/blob/master/core/src/main/test/TestFunctionality.java)
 
+3.4 [Load tests](https://github.com/PriitPaluoja/Lucy/wiki/Load-tests)
 
 
 ## Validator errors
