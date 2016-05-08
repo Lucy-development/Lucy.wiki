@@ -1,22 +1,22 @@
-# Algne seisund
+## Algne seisund
 
-## Login (http://lucy-messaging.herokuapp.com/login.html)
+### Login (http://lucy-messaging.herokuapp.com/login.html)
 * Mobile - 85/100
 * Desktop - 90/100
 
-## Pealeht (http://lucy-messaging.herokuapp.com)
+### Pealeht (http://lucy-messaging.herokuapp.com)
 * Mobile - 72/100
 * Desktop - 87/100
 
 
 
-# Optimeerimine
-## Login
+## Optimeerimine
+### Login
 
-## Pealeht
+### Pealeht
 
 
-# Pärast optimeerimist
-## Login
+## Pärast optimeerimist
+### Login
 
-## Pealeht
+### Pealeht
