@@ -67,6 +67,34 @@ Alla laetud elemendid (6):
     Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest HMTL failidest. See suurendas PageSpeed skoori 1 punkti võrra ja laadimisaega mõne ms võrra.
 
 ## Pärast optimeerimist
+
 ### Login
+PageSpeed hinnangud:
+* Mobile - 87/100
+* Desktop - 92/100
+
+Lehe laadimiseks kulunud aeg (ilma cache'ita): 607 ms  
+Lehe laadimiseks vajalike HTTP päringute arv (ilma cache'ita): 8
+
+Alla laetud elemendid (5):  
+1. login.html (652 B, 92 ms)  
+2. stylelogin_min.css (644 B, 14 ms)  
+3. fb_sdk_min.js (533 B, 20 ms)  
+4. fb_login_min.js (1.5 kB, 13 ms)  
+5. sdk.js (56.3 kB, 91 ms)  
 
 ### Pealeht
+PageSpeed hinnangud:
+* Mobile - 74/100
+* Desktop - 90/100
+
+Lehe laadimiseks kulunud aeg: 266 ms  
+Lehe laadimiseks vajalike HTTP päringute arv: 7
+
+Alla laetud elemendid (6):  
+1. index.html (2.3 kB, 26 ms)  
+2. stylemain_min.css (4.3 kB, 13 ms)  
+3. stylemainsize_min.css (1.3 kB, 20 ms)  
+4. maps.googleapis.com/maps/api/js (23 kB, 31 ms)  
+5. websocket_min.js (6 kB, 18 ms)  
+6. mainpage_min.js (1.4 kB, 17 ms) 
