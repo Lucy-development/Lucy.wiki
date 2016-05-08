@@ -5,7 +5,8 @@ Kasutasime optimeerimiseks Google PageSpeed tööriista.
 ### Login (http://lucy-messaging.herokuapp.com/login.html)
 PageSpeed hinnangud:
 * Mobile - 85/100
-* Desktop - 90/100  
+* Desktop - 90/100
+
 Lehe laadimiseks kulunud aeg: 690 ms  
 Lehe laadimiseks vajalike HTTP päringute arv: 8
 
@@ -19,7 +20,8 @@ Alla laetud elemendid (5):
 ### Pealeht (http://lucy-messaging.herokuapp.com)
 PageSpeed hinnangud:
 * Mobile - 72/100
-* Desktop - 87/100  
+* Desktop - 87/100
+
 Lehe laadimiseks kulunud aeg: 269 ms  
 Lehe laadimiseks vajalike HTTP päringute arv: 7
 
