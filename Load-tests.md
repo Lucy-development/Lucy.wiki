@@ -2,6 +2,7 @@ We used Load Impact ([loadimpact.com](https://loadimpact.com/)) for performance 
 The script for the user scenario used in the tests can be seen [here](https://github.com/PriitPaluoja/Lucy/blob/master/loadimpact_script).
 
 ### Chart
+The extremely long load time for the first user is due to the fact that the dyno has not started yet. 
 ![Load Impact Chart](https://github.com/PriitPaluoja/Lucy/blob/master/loadimpact_chart.png)
 
 ### URLs
