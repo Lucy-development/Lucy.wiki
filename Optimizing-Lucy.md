@@ -6,7 +6,9 @@ Kasutasime optimeerimiseks Google PageSpeed tööriista.
 PageSpeed hinnangud:
 * Mobile - 85/100
 * Desktop - 90/100
+
 Lehe laadimiseks kulunud aeg: 690 ms
+
 Lehe laadimiseks vajalike HTTP päringute arv: 8
 
 Alla laetud elemendid (5):
