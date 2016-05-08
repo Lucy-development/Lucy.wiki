@@ -5,10 +5,8 @@ Kasutasime optimeerimiseks Google PageSpeed tööriista.
 ### Login (http://lucy-messaging.herokuapp.com/login.html)
 PageSpeed hinnangud:
 * Mobile - 85/100
-* Desktop - 90/100
-
-Lehe laadimiseks kulunud aeg: 690 ms
-
+* Desktop - 90/100  
+Lehe laadimiseks kulunud aeg: 690 ms  
 Lehe laadimiseks vajalike HTTP päringute arv: 8
 
 Alla laetud elemendid (5):
@@ -21,8 +19,8 @@ Alla laetud elemendid (5):
 ### Pealeht (http://lucy-messaging.herokuapp.com)
 PageSpeed hinnangud:
 * Mobile - 72/100
-* Desktop - 87/100
-Lehe laadimiseks kulunud aeg: 269 ms
+* Desktop - 87/100  
+Lehe laadimiseks kulunud aeg: 269 ms  
 Lehe laadimiseks vajalike HTTP päringute arv: 7
 
 Alla laetud elemendid (6):
@@ -37,25 +35,25 @@ Alla laetud elemendid (6):
 ## Optimeerimine
 ### Login
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content (stylelogin.css)
-Ei võtnud kasutusele, sest see tähendaks terve CSS faili või sellest mingi kriitlise osa HMTL dokumenti lisamist, mis läheb vastuollu standardiga.
+    Ei võtnud kasutusele, sest see tähendaks terve CSS faili või sellest mingi kriitlise osa HMTL dokumenti lisamist, mis läheb vastuollu standardiga.
 * Enable compression (fb_login.js)
-Ei võtnud kasutusele, sest Heroku ei oma sisseehitatud võimalusi failide pakkimiseks, vaid ootab, et raamistik ise teeks seda. Spark raamistik aga ei sisalda pakkimise funktsionaalsust. Pakkimine oleks ilmselt võimalik mõne kolmanda osapoole mooduli abil, mis suunaks kõik andmed enda kaudu ja vajadusel pakendaks neid, kuid selline lähenemine ei tundunud meile mõistlik ei töökindluse ega privaatsuse vaatepunktist. Samuti ei annaks see suurt võitu, sest seda faili cache'itakse niikuinii veebilehitsejas efektiivselt, seega transporditakse seda päris harva.
+    Ei võtnud kasutusele, sest Heroku ei oma sisseehitatud võimalusi failide pakkimiseks, vaid ootab, et raamistik ise teeks seda. Spark raamistik aga ei sisalda pakkimise funktsionaalsust. Pakkimine oleks ilmselt võimalik mõne kolmanda osapoole mooduli abil, mis suunaks kõik andmed enda kaudu ja vajadusel pakendaks neid, kuid selline lähenemine ei tundunud meile mõistlik ei töökindluse ega privaatsuse vaatepunktist. Samuti ei annaks see suurt võitu, sest seda faili cache'itakse niikuinii veebilehitsejas efektiivselt, seega transporditakse seda päris harva.
 * Leverage browser caching (stylelogin.css, fb_login.js, fb_sdk.js)
-Võtsime kasutusele, nüüd hoitakse neid staatilisi faile veebilehitseja vahemälus kuni 1 nädal. See suurendas PageSpeed skoori 1-2 punkti võrra ja laadimisaega mõnekümne ms võrra (kui ressursid on vahemälus). Samuti vähendas HTTP päringute arvu vastavalt nii palju kui mitu ressurssi vahemälus on.
+    Võtsime kasutusele, nüüd hoitakse neid staatilisi faile veebilehitseja vahemälus kuni 1 nädal. See suurendas PageSpeed skoori 1-2 punkti võrra ja laadimisaega mõnekümne ms võrra (kui ressursid on vahemälus). Samuti vähendas HTTP päringute arvu vastavalt nii palju kui mitu ressurssi vahemälus on.
 * Minify JavaScript (fb_login.js)
-Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest js failidest. See suurendas PageSpeed skoori 1 punkti võrra ja laadimisaega paari ms võrra.
+    Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest js failidest. See suurendas PageSpeed skoori 1 punkti võrra ja laadimisaega paari ms võrra.
 
 ### Pealeht
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content (Google Mapsi API, stylemain.css ja stylemainsize.css)
-Google Mapsi APIt me parandada ei saa. Ka enda CSS faile ei muutnud, sest see tähendaks terve CSS faili või sellest mingi kriitlise osa HMTL dokumenti lisamist, mis läheb vastuollu standardiga.
+    Google Mapsi APIt me parandada ei saa. Ka enda CSS faile ei muutnud, sest see tähendaks terve CSS faili või sellest mingi kriitlise osa HMTL dokumenti lisamist, mis läheb vastuollu standardiga.
 * Enable compression (stylemain.css, websocket.js, index.html, stylemainsize.css, mainpage.js)
-Ei võtnud kasutusele, sest Heroku ei oma sisseehitatud võimalusi failide pakkimiseks, vaid ootab, et raamistik ise teeks seda. Spark raamistik aga ei sisalda pakkimise funktsionaalsust. Pakkimine oleks ilmselt võimalik mõne kolmanda osapoole mooduli abil, mis suunaks kõik andmed enda kaudu ja vajadusel pakendaks neid, kuid selline lähenemine ei tundunud meile mõistlik ei töökindluse ega privaatsuse vaatepunktist. Samuti ei annaks see suurt võitu, sest peaaegu kõiki faile cache'itakse niikuinii veebilehitsejas efektiivselt, seega transporditakse neid päris harva.
+    Ei võtnud kasutusele, sest Heroku ei oma sisseehitatud võimalusi failide pakkimiseks, vaid ootab, et raamistik ise teeks seda. Spark raamistik aga ei sisalda pakkimise funktsionaalsust. Pakkimine oleks ilmselt võimalik mõne kolmanda osapoole mooduli abil, mis suunaks kõik andmed enda kaudu ja vajadusel pakendaks neid, kuid selline lähenemine ei tundunud meile mõistlik ei töökindluse ega privaatsuse vaatepunktist. Samuti ei annaks see suurt võitu, sest peaaegu kõiki faile cache'itakse niikuinii veebilehitsejas efektiivselt, seega transporditakse neid päris harva.
 * Leverage browser caching (stylemain.css, websocket.js, stylemainsize.css, mainpage.js)
-Võtsime kasutusele, nüüd hoitakse neid staatilisi faile veebilehitseja vahemälus kuni 1 nädal. See suurendas PageSpeed skoori 1-2 punkti võrra ja laadimisaega mõnekümne ms võrra (kui ressursid on vahemälus). Samuti vähendas HTTP päringute arvu vastavalt nii palju kui mitu ressurssi vahemälus on.
+    Võtsime kasutusele, nüüd hoitakse neid staatilisi faile veebilehitseja vahemälus kuni 1 nädal. See suurendas PageSpeed skoori 1-2 punkti võrra ja laadimisaega mõnekümne ms võrra (kui ressursid on vahemälus). Samuti vähendas HTTP päringute arvu vastavalt nii palju kui mitu ressurssi vahemälus on.
 * Minify CSS (stylemain.css, stylemainsize.css)
-Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest CSS failidest. See suurendas PageSpeed skoori ....... punkti võrra ja laadimisaega ............ ms võrra.
+    Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest CSS failidest. See suurendas PageSpeed skoori ....... punkti võrra ja laadimisaega ............ ms võrra.
 * Minify HTML (index.html)
-Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest HMTL failidest. See suurendas PageSpeed skoori ....... punkti võrra ja laadimisaega ............ ms võrra.
+    Võtsime kasutusele, nüüd saadetakse kliendile minimeeritud versioonid kõikidest HMTL failidest. See suurendas PageSpeed skoori ....... punkti võrra ja laadimisaega ............ ms võrra.
 
 ## Pärast optimeerimist
 ### Login
