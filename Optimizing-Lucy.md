@@ -10,12 +10,12 @@ PageSpeed hinnangud:
 Lehe laadimiseks kulunud aeg: 690 ms  
 Lehe laadimiseks vajalike HTTP päringute arv: 8
 
-Alla laetud elemendid (5):
-1. login.html (660 B, 173 ms (millest 153 ms võtab DNS))
-2. stylelogin.css (848 B, 12 ms)
-3. fb_sdk.js (856 B, 20 ms)
-4. fb_login.js (2.3 kB, 13 ms)
-5. sdk.js (55.7 kB, 90 ms)
+Alla laetud elemendid (5):  
+1. login.html (660 B, 173 ms (millest 153 ms võtab DNS))  
+2. stylelogin.css (848 B, 12 ms)  
+3. fb_sdk.js (856 B, 20 ms)  
+4. fb_login.js (2.3 kB, 13 ms)  
+5. sdk.js (55.7 kB, 90 ms)  
 
 ### Pealeht (http://lucy-messaging.herokuapp.com)
 PageSpeed hinnangud:
@@ -25,13 +25,13 @@ PageSpeed hinnangud:
 Lehe laadimiseks kulunud aeg: 269 ms  
 Lehe laadimiseks vajalike HTTP päringute arv: 7
 
-Alla laetud elemendid (6):
-1. index.html (3 kB, 179 ms (millest 157 ms võtab DNS))
-2. stylemain.css (7.2 kB, 14 ms)
-3. stylemainsize.css (2.3 kB, 22 ms)
-4. maps.googleapis.com/maps/api/js (23 kB, 29 ms)
-5. websocket.js (11.7 kB, 13 ms)
-6. mainpage.js (2 kB, 30 ms)
+Alla laetud elemendid (6):  
+1. index.html (3 kB, 179 ms (millest 157 ms võtab DNS))  
+2. stylemain.css (7.2 kB, 14 ms)  
+3. stylemainsize.css (2.3 kB, 22 ms)  
+4. maps.googleapis.com/maps/api/js (23 kB, 29 ms)  
+5. websocket.js (11.7 kB, 13 ms)  
+6. mainpage.js (2 kB, 30 ms)  
 
 
 ## Optimeerimine
