@@ -6,5 +6,4 @@ We used Load Impact for performance testing. The test lasted 5 minutes, during w
 ### URLs
 ![Load Impact Pages](https://github.com/PriitPaluoja/Lucy/blob/master/loadimpact_pages.png)
 
-The results show that when increasing the number of users, the load time stays on the same level, about 200 ms, which indicates a successful load test. 
-
+The results show that when increasing the number of users, the load time stays on the same level, about 200 ms, which indicates a successful performance. As optimization was done before load tests, this result was expected.
